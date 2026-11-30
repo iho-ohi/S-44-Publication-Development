@@ -99,7 +99,7 @@ When gridded <<bm-bathymetric-model,bathymetric models>> are generated using a f
 When statistical gridding methods are employed, it is possible for the gridding algorithm to omit a significant shoal depth on a <<bm-feature,feature>> of interest.  Tools exist inside many hydrographic data processing packages to override node values and manually force the model to honour a shoal depth.  It is the responsibility of the hydrographic office or authority, to define the thresholds for when overrides are appropriate.  Some thresholds will be <<bm-uncertainty,uncertainty>>-based, e.g. only override the statistically significant nodal depth value when the difference between the node value and nearest shoal sample exceeds the allowable <<bm-total-vertical-uncertainty,total vertical uncertainty>> (<<bm-total-vertical-uncertainty,TVU>>) at the nodal depth.  Other thresholds may be defined by scale of the product that the data set was collected to support.  Comments on <<bm-feature,feature>> selection and nodal override methods should accompany the gridded <<bm-bathymetric-model,bathymetric model>> to allow the end users to determine if it is appropriate for the intended use.
 
 [[sec-d-4gridding-methods]]
-==== *D.4 Gridding methods*
+==== D.4 Gridding methods
 
 Several possible gridding methods for both dense and sparse data sets exist.  The hydrographic office or authority is responsible for determining the appropriate method for the intended purpose of the resultant gridded data set.  This determination should consider the implementation of the gridding method or algorithm in the selected software package.  This determination should also consider the method of grid node representation and portrayal within the selected software.
 

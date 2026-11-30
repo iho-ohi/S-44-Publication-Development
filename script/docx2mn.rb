@@ -957,7 +957,11 @@ module S44DocxToMn
 
     def render_heading(b, out)
       out << "[[#{b.anchor}]]"
-      out << "#{'=' * b.level} #{sentence_case_heading(render_inline(b.para).strip)}"
+      text = sentence_case_heading(render_inline(b.para).strip)
+      # a Word paragraph that bolded the entire heading (D.4) carries a
+      # redundant whole-heading marker - headings are styled already
+      text = text.sub(/\A\*(.+)\*\z/, '\1')
+      out << "#{'=' * b.level} #{text}"
     end
 
     def render_body(b, out)

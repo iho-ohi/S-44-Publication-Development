@@ -327,7 +327,9 @@ module S44DocxToMn
       # Word TOC field whose cached entries are empty leaves only the
       # title paragraph; Metanorma generates its own table of contents.
       return :skip if text.match?(/\A(table of )?contents\z/i)
-      return :note if text.match?(/\A\s*note\b\s*\d*\s*[-–—:.]/i)
+      # "Note:"-led paragraphs in S-44 6.3.0 carry no note style in the
+      # source (the publication renders them as ordinary body text with a
+      # bold lead) - they stay body paragraphs, never [NOTE] blocks.
       return :list_item if num
 
       :body
@@ -957,18 +959,6 @@ module S44DocxToMn
       out << "++++"
     end
 
-    def render_note(b, out)
-      text = render_inline(b.para)
-      text = text.sub(/\A\s*Note\s*\d*\s*[-–—:.]?\s*/i, "")
-      return if text.strip.empty?
-
-      b.anchors.each { |id| out << "[[#{id}]]" }
-      out << "[NOTE]"
-      out << "===="
-      out << hardbreaks(text)
-      out << "===="
-    end
-
     def render_list_item(b, out)
       marker = b.fmt == "bullet" ? "*" * (b.ilvl + 1) : "." * (b.ilvl + 1)
       text = hardbreaks(render_inline(b.para))
@@ -1166,8 +1156,11 @@ module S44DocxToMn
           end
         end
 
-        if b.type == :note && !annex_seq.empty? &&
-           b.para.text.match?(/This annex is .*not an integral part/i)
+        # annex boundary sentence ("Note: This annex is not an integral
+        # part...") is an ordinary body paragraph in the source - match on
+        # text, not on a note block type
+        if !annex_seq.empty? &&
+           b.para&.text&.match?(/This annex is .*not an integral part/i)
           annex = annex_seq.shift
           sections << { file: annex[:file], annex_anchor: annex[:anchor], annex_title: annex[:title], blocks: [] }
         end

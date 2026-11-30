@@ -536,10 +536,7 @@ h|*h*
 |
 |===
 
-[NOTE]
-====
 *Note 1:* To use the parameter “_b_”, as a percentage of depth, multiply it by 100.
-====
 
 [[tbl-7]]
 [cols="a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a"]
@@ -825,7 +822,4 @@ a|As Req to GT
 |===
 
 [[bm-note-2]]
-[NOTE]
-====
 *Note 2*: PHY = Physical Sampling.  VIS = Visual/Optical Analysis.  LAB = Laboratory Analysis.  INF = Inference Technique.  w/ = With.  GT = Ground Truth.  As Req to GT = As Required to Ground Truth any Inference Technique (see <<sec-nature-of-the-bottom,section 3.8>>).
-====

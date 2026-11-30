@@ -11,10 +11,7 @@ a|_“This [document/publication] is a translation of IHO [document/publication]
 The IHO Logo or other identifiers shall not be used in any derived product without prior written permission from the IHO.
 |===
 
-[NOTE]
-====
 *Note:* Annexes <<front-annex-bguidelines-for-quality-management,B>>, <<bm-annex-c-guidance,C>> and <<bm-annex-d-gridded,D>> will be removed from this document when the information contained in them is fully included in IHO Publication C-13, _Manual on Hydrography_
-====
 
 [.preface]
 [[front-preface]]
@@ -48,10 +45,7 @@ While the hydrographic surveyor may have some flexibility on how to conduct surv
 
 The information contained in annexes <<front-annex-bguidelines-for-quality-management,B>>, <<bm-annex-c-guidance,C>>, and <<bm-annex-d-gridded,D>> provide some guidance on <<annex-guidelines-quality-management,quality control>>, data processing, and considerations for gridded bathymetry.  These Annexes are not an integral part of the S-44 Standards and will be removed when the information therein is fully incorporated into IHO Publication C-13, _Manual on Hydrography_.
 
-[NOTE]
-====
 *Note:* The publication of this new edition of the standard does not invalidate surveys, or the safety of navigation products based on surveys conducted in accordance with previous editions.
-====
 
 [.preface]
 [[front-document-history]]
@@ -149,10 +143,7 @@ Formatting:
 [[front-glossary]]
 == GLOSSARY
 
-[NOTE]
-====
 *Note:* The terms defined below are those most relevant to this publication.  A much larger selection of terms is defined in IHO Special Publication S-32 (Hydrographic Dictionary) and should be consulted if the required term is not listed below.  If a term listed below has a different definition in S-32, the definition given below should be used in relation to the standards presented herein.
-====
 
 For the purpose of this Publication the words:
 

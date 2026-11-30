@@ -3,10 +3,7 @@
 == Guidance for A Priori and A Posteriori Quality Control
 
 [[bm-annex-c-guidance]]
-[NOTE]
-====
 *Note*: This annex is *not* an integral part of the S-44 Standards and will be removed when the information therein is fully incorporated into IHO Publication C-13, _Manual on Hydrography_.
-====
 
 The S-44 standards refer to quality standards for both _a priori_ and _a posteriori_ results.  In this guidance a brief view on how to determine the uncertainties for _a priori_ and _a posteriori_ is given.  Determining uncertainties is necessary for any technique used in hydrographic surveys.  Methods to establish the <<bm-uncertainty,uncertainty>> may differ greatly for each survey technique used.
 

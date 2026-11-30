@@ -1,6 +1,6 @@
 [[annex-gridded-bathymetry]]
 [appendix]
-== Gridded Bathymetry Considerations
+== Gridded bathymetry considerations
 
 [[bm-annex-d-gridded]]
 *Note*: This annex is *not* an integral part of the S-44 Standards and will be removed when the information therein is fully incorporated into IHO Publication C-13, _Manual on Hydrography_.
@@ -64,10 +64,10 @@ Gridded <<bm-bathymetric-model,bathymetric models>> are also used for small-scal
 *Uncertainty Type:*  The type of calculation that has been used to calculate the uncertainty associated with a grid node.
 
 [[sec-d-3grid-considerations]]
-=== D.3 Grid Considerations
+=== D.3 Grid considerations
 
 [[sec-d-3-1grid-resolution]]
-==== D.3.1 Grid Resolution
+==== D.3.1 Grid resolution
 
 Gridded <<bm-bathymetric-model,bathymetric models>> are commonly generated using a fixed resolution per a pre-defined depth range.  A compromise is often made when selecting a fixed resolution over a given depth range, where ultimately the grid resolution cannot be chosen at the same time for the shallowest and the deepest depths.
 
@@ -80,26 +80,26 @@ The grid resolution should also be chosen to consider the achieved horizontal <<
 Grid resolution should ultimately be determined based on the intended use of the grid and therefore a survey may require grids of different resolutions to satisfy multiple purposes.
 
 [[sec-d-3-2sample-density]]
-==== D.3.2 Sample Density
+==== D.3.2 Sample density
 
 It is the responsibility of the hydrographic office or authority, to determine an acceptable data density requirement which allows for an accurate depiction of significant bottom <<bm-feature,features>> and reliable estimate of depth within the local vicinity of the grid nodes without allowing opportunity for data _holidays_ to be masked by grid resolution.  This determination requires surveyors to verify sensor <<bm-feature-detection,feature detection>>performance prior to its use, including selection and employment of appropriate collection parameters.
 
 If statistical gridding methods are to be employed, acceptable data densities should be specified with a minimum threshold of accepted samples per area (e.g. greater than or equal to five (5) samples per node).  Data density requirements should also describe the percentage of nodes within the grid that are required to achieve this density, e.g. at least 95% of all nodes within the grid shall be populated with the minimum required density.
 
 [[sec-d-3-3grid-coverage]]
-==== D.3.3 Grid Coverage
+==== D.3.3 Grid coverage
 
 It is the responsibility of the hydrographic office or authority, to define a data gap or data holiday.  The definition should describe the area on the bottom, by number of continuous nodes with no depth present.
 
 When gridded <<bm-bathymetric-model,bathymetric models>> are generated using a fixed resolution per a pre-defined depth range, overlap between adjacent grids should exist in order to ensure that no gaps in coverage between neighbouring grids are generated.
 
 [[sec-d-3-4hydrographer-overrides-to-grid-nodes]]
-==== D.3.4 Hydrographer Overrides to Grid Nodes
+==== D.3.4 Hydrographer overrides to grid nodes
 
 When statistical gridding methods are employed, it is possible for the gridding algorithm to omit a significant shoal depth on a <<bm-feature,feature>> of interest.  Tools exist inside many hydrographic data processing packages to override node values and manually force the model to honour a shoal depth.  It is the responsibility of the hydrographic office or authority, to define the thresholds for when overrides are appropriate.  Some thresholds will be <<bm-uncertainty,uncertainty>>-based, e.g. only override the statistically significant nodal depth value when the difference between the node value and nearest shoal sample exceeds the allowable <<bm-total-vertical-uncertainty,total vertical uncertainty>> (<<bm-total-vertical-uncertainty,TVU>>) at the nodal depth.  Other thresholds may be defined by scale of the product that the data set was collected to support.  Comments on <<bm-feature,feature>> selection and nodal override methods should accompany the gridded <<bm-bathymetric-model,bathymetric model>> to allow the end users to determine if it is appropriate for the intended use.
 
 [[sec-d-4gridding-methods]]
-==== *D.4 Gridding Methods*
+==== *D.4 Gridding methods*
 
 Several possible gridding methods for both dense and sparse data sets exist.  The hydrographic office or authority is responsible for determining the appropriate method for the intended purpose of the resultant gridded data set.  This determination should consider the implementation of the gridding method or algorithm in the selected software package.  This determination should also consider the method of grid node representation and portrayal within the selected software.
 
@@ -119,7 +119,7 @@ The following list provides some of the methods commonly used when gridding bath
 * The *Kriging* gridding method is a geostatistical interpolation method that generates an estimated surface from a scattered set of points with a known depth.
 
 [[sec-d-5grid-uncertainty]]
-=== D.5 Grid Uncertainty
+=== D.5 Grid uncertainty
 
 The <<bm-uncertainty,uncertainty>> associated with the elevation value contained within gridded <<bm-bathymetric-model,bathymetric models>> can be described using a variety of methods, which may include:
 
@@ -143,17 +143,17 @@ If required, obtaining a horizontal <<bm-uncertainty,uncertainty>> for a grid no
 Gridded <<bm-bathymetric-model,bathymetric models>> are a common product of a hydrographic survey; however, the utility of the model representation begins well before a survey data set is finalised as this data can also be used to verify survey requirements during hydrographic collection and certify quality of a data set during data set validation efforts.
 
 [[sec-d-6-1survey-data-collection]]
-==== D.6.1 Survey Data Collection
+==== D.6.1 Survey data collection
 
 Gridded <<bm-bathymetric-model,bathymetric models>> can provide valuable information regarding underway bottom sample density and identification of significant bottom <<bm-feature,features>>.  These models can be leveraged to assess where and to what degree bathymetric coverage has been achieved, objects are identified for feature search, and where holidays exist.  Monitoring of these items during survey operations is necessary for the qualification of field data completeness prior to departing the survey area.
 
 [[sec-d-6-2survey-data-validation]]
-==== D.6.2 Survey Data Validation
+==== D.6.2 Survey data validation
 
 Gridded <<bm-bathymetric-model,bathymetric models>> can serve as a comparison tool to examine depth data consistency within a survey and the presence of random and systematic data set <<bm-error,errors>>.  These models can also serve as a comparison tool between neighbouring surveys and between different collection sensors.  Comparisons between high resolution gridded data and legacy point data can also be accomplished to provide statistics on differences and aid in the prioritisation scheme for future product updates.  Comparison of gridded depth and associated nodal <<bm-uncertainty,uncertainty>> is another common method used in determining whether a survey data set complies with required <<bm-uncertainty,uncertainty>> thresholds as well.
 
 [[sec-d-6-3survey-data-deliverable]]
-==== D.6.3 Survey Data Deliverable
+==== D.6.3 Survey data deliverable
 
 As mentioned throughout this annex, gridded <<bm-bathymetric-model,bathymetric models>> in the presence of survey logs, reports and other <<bm-metadata,metadata>> are sufficient to serve as the authoritative result and deliverable of the survey.  Gridded models also serve as the direct input for the generation of products supporting safety of navigation and other protection of the marine environment objectives.
 

@@ -1,13 +1,13 @@
 [[annex-guidelines-quality-management]]
 [appendix]
-== Guidelines for Quality Management
+== Guidelines for quality management
 
 *Note*: This annex is *not* an integral part of the S-44 Standards and will be removed when the information therein is fully incorporated into IHO Publication C-13, _Manual on Hydrography_.
 
 *Quality control:* Quality evaluation procedure for maintaining standards in products by testing the output against the specification.
 
 [[sec-b-1quality-control]]
-=== B.1 Quality Control
+=== B.1 Quality control
 
 Quality control requires more than proving that the end results of the survey are within the required limits stated in the S-44.  To achieve the required quality there are three important fields affecting the quality: Material, Procedures, and Personnel.  All fields are essential for the quality control of the hydrographic products.  Quality control is not just about figures and computations; rather it is a complete overview of all factors affecting the survey.
 

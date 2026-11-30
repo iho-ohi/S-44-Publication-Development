@@ -1,6 +1,6 @@
 [[annex-matrix-guidance]]
 [appendix]
-== Matrix Guidance
+== Matrix guidance
 
 [[sec-introduction-8]]
 === Introduction
@@ -41,7 +41,7 @@ h|*N*
 image::figure-example-pb4-derivation-of-fixed-aids-features-significant-to.png[]
 
 [[sec-examples-of-matrix-realisations]]
-=== Examples of Matrix Realisations:
+=== Examples of matrix realisations:
 
 A.2.1 Matrix Representations
 

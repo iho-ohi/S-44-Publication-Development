@@ -98,17 +98,17 @@ module S44DocxToMn
     ANNEX_SEQUENCE = [
       { file: "ab-quality-management.adoc",
         anchor: "annex-guidelines-quality-management",
-        title: "Guidelines for Quality Management" },
+        title: "Guidelines for quality management" },
       { file: "ac-quality-control.adoc",
         anchor: "annex-guidance-priori",
-        title: "Guidance for A Priori and A Posteriori Quality Control" },
+        title: "Guidance for a priori and a posteriori quality control" },
       { file: "ad-gridded-bathymetry.adoc",
         anchor: "annex-gridded-bathymetry",
-        title: "Gridded Bathymetry Considerations" },
+        title: "Gridded bathymetry considerations" },
     ].freeze
 
     ANNEX_A = { file: "aa-matrix-guidance.adoc", anchor: "annex-matrix-guidance",
-                title: "Matrix Guidance" }.freeze
+                title: "Matrix guidance" }.freeze
 
     DOCUMENT_ATTRIBUTES = {
       title: "IHO Standards for Hydrographic Surveys",
@@ -923,12 +923,41 @@ module S44DocxToMn
     def render_front_heading(b, out)
       out << "[.preface]"
       out << "[[#{b.anchor}]]"
-      out << "== #{render_inline(b.para).strip}"
+      out << "== #{sentence_case_heading(render_inline(b.para).strip)}"
+    end
+
+    # Sources carry sentence case; case titlization happens only at
+    # rendering. Word headings arrive ALL-CAPS or Title Case - normalize
+    # to sentence case, keeping acronyms, numbered designators (C.1,
+    # D.3.1), and annex/chapter letters (Annex A).
+    HEADING_ACRONYMS = %w[IHO GNSS TVU THU TPU INT ISO BAG GEBCO S-44 S-32].freeze
+
+    def sentence_case_heading(text)
+      words = text.split(" ", -1)
+      out = []
+      cap_next = true
+      words.each_with_index do |w, i|
+        prev = i.zero? ? "" : out[i - 1]
+        core = w[/[A-Za-z][A-Za-z0-9\-]*/] || ""
+        token = w.gsub(/[^A-Za-z0-9.\-]/, "")
+        if HEADING_ACRONYMS.include?(core) ||
+           token.match?(/\A[A-Z]\.\d(\.\d)*\z/) ||
+           (core.match?(/\A[A-Z]\z/) && prev.downcase.match?(/\A(annex|chapter)\b/))
+          out << w
+          cap_next = true
+        elsif cap_next
+          out << w.downcase.sub(/[a-z]/) { |c| c.upcase }
+          cap_next = false
+        else
+          out << w.downcase
+        end
+      end
+      out.join(" ")
     end
 
     def render_heading(b, out)
       out << "[[#{b.anchor}]]"
-      out << "#{'=' * b.level} #{render_inline(b.para).strip}"
+      out << "#{'=' * b.level} #{sentence_case_heading(render_inline(b.para).strip)}"
     end
 
     def render_body(b, out)

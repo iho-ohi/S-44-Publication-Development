@@ -15,7 +15,7 @@ The IHO Logo or other identifiers shall not be used in any derived product witho
 
 [.preface]
 [[front-preface]]
-== PREFACE
+== Preface
 
 This Publication (S-44) defines the standard applicable to hydrographic surveys and takes its place amongst the other International Hydrographic Organization (IHO) publications, designed to improve the safety of navigation, knowledge, and protection of the marine environment.
 
@@ -31,7 +31,7 @@ By Circular Letter (CL) 36/2020 of 09 November 2020, the IHO established the Hyd
 
 [.preface]
 [[front-introduction]]
-== INTRODUCTION
+== Introduction
 
 This publication aims to provide a set of standards for hydrographic surveys and a tool for classification of bathymetric and supporting oceanographic datasets, primarily used to compile navigational charts essential for the safety of navigation, knowledge and the protection of the marine environment.  It specifies the *minimum**standards* to be achieved for applicable data based on the intended use.  Where and when necessary, hydrographic offices or organisations are encouraged to define more stringent or specific requirements as national or regional realisations of the standard.  This publication does not contain procedures for setting up equipment, conducting the survey, or for processing the resultant data.  IHO Publication C-13, _Manual on Hydrography,_ should be consulted for information on those topics (downloadable from the IHO homepage: link:https://iho.int/[www.iho.int]).
 
@@ -49,7 +49,7 @@ The information contained in annexes <<front-annex-bguidelines-for-quality-manag
 
 [.preface]
 [[front-document-history]]
-== DOCUMENT HISTORY
+== Document history
 
 Changes to this Standard are coordinated by the  link:https://iho.int/en/hswg[IHO Hydrographic Surveys Working Group]. New editions will be made available via the IHO website.
 
@@ -141,7 +141,7 @@ Formatting:
 
 [.preface]
 [[front-glossary]]
-== GLOSSARY
+== Glossary
 
 *Note:* The terms defined below are those most relevant to this publication.  A much larger selection of terms is defined in IHO Special Publication S-32 (Hydrographic Dictionary) and should be consulted if the required term is not listed below.  If a term listed below has a different definition in S-32, the definition given below should be used in relation to the standards presented herein.
 
@@ -217,16 +217,16 @@ Terms that are only used within the Annexes are not included in this Glossary; t
 
 [.preface]
 [[front-annex-amatrix-guidance]]
-== ANNEX A MATRIX GUIDANCE
+== Annex A Matrix guidance
 
 [.preface]
 [[front-annex-bguidelines-for-quality-management]]
-== ANNEX B GUIDELINES FOR QUALITY MANAGEMENT
+== Annex B Guidelines for quality management
 
 [.preface]
 [[front-annex-cguidance-for-a-priori-and-a-posteriori-quality-contro]]
-== ANNEX C GUIDANCE FOR A PRIORI AND A POSTERIORI QUALITY CONTROL
+== Annex C Guidance for a priori and a posteriori quality control
 
 [.preface]
 [[front-annex-dgridded-bathymetry-considerations]]
-== ANNEX D GRIDDED BATHYMETRY CONSIDERATIONS
+== Annex D Gridded bathymetry considerations

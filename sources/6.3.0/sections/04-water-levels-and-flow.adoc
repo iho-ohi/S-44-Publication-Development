@@ -1,5 +1,5 @@
 [[sec-water-levels-and-flow]]
-== WATER LEVELS AND FLOW
+== Water levels and flow
 
 [[sec-introduction-4]]
 === Introduction
@@ -9,17 +9,17 @@ In this chapter, water levels are considered in the context of supporting the ve
 For requirements to clearly determine chart and land survey vertical reference frame connections, or relationships, see <<sec-chart-and-land-survey-vertical-reference-frame-connections,section 2.5>>.
 
 [[sec-water-level-tidal-predictions]]
-=== Water Level (Tidal) Predictions
+=== Water level (tidal) predictions
 
 Water level observations may be required to facilitate generation and maintenance of tidal prediction models and the production of Tide Tables.  These observations should cover as long a period as possible to capture the full range of water level variability and preferably not less than 30 days. Tidal predictions should be referenced to a suitably determined vertical reference frame.
 
 [[sec-reductions-from-water-level-observations]]
-=== Reductions from Water Level Observations
+=== Reductions from water level observations
 
 Whenever surveyed/predicted water levels or tides are used to reduce soundings to a vertical reference frame, allowance shall be made in the <<bm-total-vertical-uncertainty,TVU>> calculations for the <<bm-uncertainty,uncertainty>> of the values.  Observed values are preferred over predicted.
 
 [[sec-surface-current-observations]]
-=== Surface Current Observations
+=== Surface current observations
 
 The speed and direction of surface currents which may exceed 0.5 knots should be observed in key areas, if not already defined.  For example, at the entrances to harbours and channels, at any change in direction of a channel, in anchorages, and adjacent to wharf areas.  It is also recommended to measure coastal and offshore currents when they are of sufficient strength to affect surface navigation.
 

@@ -318,7 +318,11 @@ module S44DocxToMn
 
     def classify_body(para, text, num)
       if text.empty?
+        # Paragraph#text excludes hyperlink innards - a hyperlink-only
+        # paragraph (the GEBCO reference in Annex D) is real content
         return :body if paragraph_drawings(para).any?
+        return :skip if toc_entry_paragraph?(para)
+        return :body if Array(para.hyperlinks).any?
         return :skip if Array(para.bookmark_starts).empty?
 
         return :body # bookmark-only paragraph: inline anchor holder
@@ -727,6 +731,19 @@ module S44DocxToMn
         warn_once("non-external hyperlink relationship #{link.id}")
         Segment.new(raw: text)
       end
+    end
+
+    # The Word TOC's cached entries are internal-anchor hyperlink
+    # paragraphs with dotted leaders or a trailing page number; Metanorma
+    # renders its own table of contents, so they are dropped. External
+    # (relationship-targeted) hyperlink-only paragraphs - e.g. the GEBCO
+    # reference in Annex D - are content and must survive.
+    def toc_entry_paragraph?(para)
+      links = Array(para.hyperlinks)
+      return false if links.empty? || links.any? { |l| l.anchor.nil? }
+
+      text = links.map { |l| l.runs.map { |r| plain_run_text(r) }.join }.join(" ")
+      text =~ /(\.{4,}|…{2,})|\s(?:[ivxlcdm]+|\d+)\z/i
     end
 
     def plain_run_text(run)

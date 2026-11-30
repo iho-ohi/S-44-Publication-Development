@@ -29,6 +29,8 @@ Digital Elevation Model Technologies and Applications: The DEM User’s Manual �
 
 GEBCO – Frequently Asked Questions:
 
+link:https://www.gebco.net/about_us/faq/%23creating_a_bathy_grid[https://www.gebco.net/about_us/faq/#creating_a_bathy_grid]
+
 [[sec-d-1introduction]]
 === D.1 Introduction
 
